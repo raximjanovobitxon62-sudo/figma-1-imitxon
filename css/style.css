@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+/* Josefin san */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.wrapper{
+    width: 100%;
+    max-width: 1440px;
+    margin: auto;
+    padding: 0 50px;
+}
+.header{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__logo{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: #E16463;
+}
+.header__links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.header__links--linkk{
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    color: #E16463;
+}
+.header__links--link{
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    color: black;
+}
+.chiziq{
+    margin-top: 20px;    
+}
+
+/* 2peyj */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text__quti{
+    width: 45%;
+}
+
+.katta__yozuv {
+    font-size: 56px;
+    font-weight: 600;
+}
+
+.italic__yozuv {
+    font-family: "Cursive", serif;
+    font-size: 28px;
+    font-style: italic;
+}
+
+.kichik__matn {
+    margin-top: 25px;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.matn {
+    margin-top: 10px;
+    color: #444;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 25px;
+    border: 1px solid #b36a6a;
+    border-radius: 25px;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b36a6a;
+    color: white;
+}
+/* 3peyj */
+.img__box {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.placeholder {
+    width: 280px;
+    height: 380px;
+    border: 2px solid #d88;
+    border-radius: 150px 150px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ddd;
+    color: #555;
+    font-size: 20px;
+    text-align: center;
+}
+.katta__yozuvi{
+    font-size: 70px;
+}
+.italic__yozuvi{
+    font-size: 50px;   
+    font-family: "Cursive", serif;
+    font-style: italic;
+}
+
+.uchtalik__rasm {
+    display: inline-block;
+    margin-right: 15px;
+}
+.uchtalik__rasm img{
+    width: 300px;
+    height: 400px;
+    gap: 300px;
+}
+/* 4peyj */
+.service-section {
+    text-align: center;
+    padding: 40px 0;
+    background: #f5f4f4;
+}
+.service-title {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+.service-title .italic {
+    font-style: italic;
+    font-family: "Cursive", serif;
+    font-size: 55px;
+}
+.service-title .bold {
+    font-weight: 700;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.card {
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.card h3 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.card p {
+    font-size: 16px;
+}
+
+.red {
+    background: #de6866;
+}
+
+.pink {
+    background: #c37281;
+}
+
+/* 5peyj */
+.peyj__besh{
+    max-width: 2000px;
+    height: 800px;
+}
+
+
+
+
+
+
+/* 6 peyj */
+
+.oltinchi__peyj{
+    max-width: 1500px;
+    height: 800px;
+}
+
+
+/* 7peyj */
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: #E16463;
+    color: white;
+    padding: 50px 100px;
+    line-height: 40px;
+}
+
+.wrapperr{
+    display: flex;
+    justify-content: space-between;
+}
+
+.liniya{
+    width: 100%;
+    height: 1px;
+    margin-top: 20px;
+    background-color: #FFFFFF;
+}
+
+.kichik__yozuv{
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+}
+
+
+
